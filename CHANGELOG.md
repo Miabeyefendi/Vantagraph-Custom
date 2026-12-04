@@ -8,6 +8,18 @@ Every released version of Vantagraph Custom, newest first. The format follows
 
 ---
 
+## [1.1.6](https://github.com/Miabeyefendi/Vantagraph-Custom/releases/tag/1.1.6) - 2026-12-05
+
+Spotify 1.3.12 and a faster class mapper. Checked on Spotify `1.3.12.2781` with Spicetify `2.46.7`: panels,
+player bar, hearts and 37 pages look the same as on 1.3.11.
+
+### Changed
+
+- Scrolling costs less. Chrome tried `:has()` on every `div` of the page for selectors such as
+  `card div:has(> button)`; the theme now finds the inner element and steps up, which gives the same elements.
+  Over a scroll through Home, Liked Songs and an album the theme's script time went from 115-131 to 71 ms on
+  Vantagraph and from 86 to 64 ms on Vantagraph Custom (warmed up session).
+
 ## [1.1.5](https://github.com/Miabeyefendi/Vantagraph-Custom/releases/tag/1.1.5) - 2026-11-29
 
 Spotify 1.3.11 and a lighter class mapper. Checked on Spotify `1.3.11.2657` with Spicetify `2.46.7`: panels,
