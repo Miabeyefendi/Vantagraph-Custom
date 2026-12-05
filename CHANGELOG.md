@@ -8,6 +8,18 @@ Every released version of Vantagraph Custom, newest first. The format follows
 
 ---
 
+## [1.1.7](https://github.com/Miabeyefendi/Vantagraph-Custom/releases/tag/1.1.7) - 2026-12-05
+
+Two layout fixes. Checked on Spotify `1.3.12.2781` with Spicetify `2.46.7`.
+
+### Fixed
+
+- Home feed cards ("More like ...", "Made for you") cut off their button row: Spotify slides the card footer down by
+  56px until hover, and the theme only held its height open. The footer now stays in place, with the same gap under
+  the buttons as above the title.
+- The theme's two top bar buttons showed through Spotify's full screen view, off line with its own controls. They now
+  sit behind it like the rest of the top bar.
+
 ## [1.1.6](https://github.com/Miabeyefendi/Vantagraph-Custom/releases/tag/1.1.6) - 2026-12-05
 
 Spotify 1.3.12 and a faster class mapper. Checked on Spotify `1.3.12.2781` with Spicetify `2.46.7`: panels,
